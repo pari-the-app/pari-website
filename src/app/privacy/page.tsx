@@ -2,9 +2,36 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/site/legal-page";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — PARI",
+  title: "Privacy Policy",
   description:
-    "How PARI collects, uses, shares, and protects your information. Effective 30 December 2026.",
+    "Read PARI's privacy policy to learn how we collect, use, share, and protect personal information in our harvest booking platform.",
+  alternates: {
+    canonical: "/privacy",
+  },
+  openGraph: {
+    title: "Privacy Policy | PARI",
+    description:
+      "How PARI collects, uses, shares, and protects personal information. Effective 30 December 2026.",
+    siteName: "PARI",
+    type: "website",
+    locale: "en_IN",
+    url: "/privacy",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "PARI harvest services in Kerala",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy | PARI",
+    description:
+      "How PARI collects, uses, shares, and protects personal information. Effective 30 December 2026.",
+    images: ["/opengraph-image"],
+  },
 };
 
 const SECTIONS = [

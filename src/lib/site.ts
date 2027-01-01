@@ -4,6 +4,8 @@
  * Use these constants everywhere; do not invent company details.
  */
 
+export const SITE_URL = "https://www.pariapp.online";
+
 export const CONTACT = {
   operator: "PARI (Kerala Coconut Climbing Co.)",
   city: "Kannur, Kerala, India",

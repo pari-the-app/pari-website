@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Fraunces } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
+import { SITE_URL } from "@/lib/site";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -17,37 +18,46 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "PARI — Book Verified Climbers for Coconut, Arecanut & Pepper Plucking · Kerala",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "PARI App | Kerala Coconut & Arecanut Plucking",
+    template: "%s | PARI",
+  },
   description:
-    "PARI connects Kerala's tree owners with verified local climbers for coconut, arecanut and pepper plucking and coconut takeaway. ₹70 per tree, Cash on Service — 100% of the payment goes to the climber.",
-  keywords: [
-    "PARI",
-    "coconut plucking",
-    "arecanut plucking",
-    "pepper plucking",
-    "coconut takeaway",
-    "Kerala harvest",
-    "climbers",
-    "harvest services",
-    "tree plucking",
-    "on-demand agriculture",
-  ],
-  authors: [{ name: "PARI" }],
+    "Discover the PARI App, launching soon in Kerala for coconut, arecanut and pepper plucking. Verified local climbers, coconut takeaway, ₹70 per tree, and Cash on Service.",
+  applicationName: "PARI",
+  authors: [{ name: "PARI", url: SITE_URL }],
+  creator: "PARI",
+  publisher: "PARI",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   icons: {
     icon: "/pari-icon.png",
   },
   openGraph: {
-    title: "PARI — Book Verified Climbers for Coconut, Arecanut & Pepper Plucking · Kerala",
+    title: "PARI App | Kerala Coconut & Arecanut Plucking",
     description:
-      "Book verified climbers near you for coconut, arecanut and pepper plucking. ₹70 per tree, Cash on Service — 100% of the payment goes to the climber.",
+      "Discover the PARI App, launching soon in Kerala for coconut, arecanut and pepper plucking. Verified local climbers, coconut takeaway, ₹70 per tree, and Cash on Service.",
     siteName: "PARI",
     type: "website",
+    locale: "en_IN",
+    url: "/",
   },
   twitter: {
     card: "summary_large_image",
-    title: "PARI — Book Verified Climbers for Coconut, Arecanut & Pepper Plucking · Kerala",
+    title: "PARI App | Kerala Coconut & Arecanut Plucking",
     description:
-      "Book verified climbers near you for coconut, arecanut and pepper plucking. ₹70 per tree, Cash on Service — 100% to the climber.",
+      "Discover the PARI App, launching soon in Kerala for coconut, arecanut and pepper plucking. Verified local climbers, coconut takeaway, ₹70 per tree, and Cash on Service.",
+    images: ["/opengraph-image"],
   },
 };
 
