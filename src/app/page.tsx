@@ -1,6 +1,7 @@
 import { SiteHeader } from "@/components/site/site-header";
 import { HeroSection } from "@/components/site/hero-section";
 import { StatsBar } from "@/components/site/stats-bar";
+import { LaunchVideoSection } from "@/components/site/launch-video-section";
 import { ProblemSolution } from "@/components/site/problem-solution";
 import { FeaturesGrid } from "@/components/site/features-grid";
 import { HowItWorks } from "@/components/site/how-it-works";
@@ -19,6 +20,7 @@ export default function Home() {
       <main className="flex-1">
         <HeroSection />
         <StatsBar />
+        <LaunchVideoSection />
         <ProblemSolution />
         <FeaturesGrid />
         <HowItWorks />
