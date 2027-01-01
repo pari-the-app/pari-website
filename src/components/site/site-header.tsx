@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Menu, X, Leaf } from "lucide-react";
+import Image from "next/image";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -46,9 +47,13 @@ export function SiteHeader() {
         <div className="flex h-16 sm:h-20 items-center justify-between gap-4">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
-            <span className="relative inline-flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-moss text-cream shadow-sm transition-transform group-hover:scale-105">
-              <Leaf className="h-5 w-5" strokeWidth={2.2} />
-            </span>
+            <Image
+              src="/pari_logo.png"
+              alt=""
+              width={40}
+              height={40}
+              className="h-9 w-9 rounded-full object-cover shadow-sm transition-transform group-hover:scale-105 sm:h-10 sm:w-10"
+            />
             <span className="flex flex-col leading-none">
               <span className="font-display text-xl sm:text-2xl font-semibold tracking-tight text-bark">
                 PARI
@@ -108,9 +113,13 @@ export function SiteHeader() {
                 </SheetDescription>
                 <div className="flex items-center justify-between px-5 h-16 border-b border-[#E8DCC2]">
                   <div className="flex items-center gap-2">
-                    <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-moss text-cream">
-                      <Leaf className="h-4 w-4" />
-                    </span>
+                    <Image
+                      src="/pari_logo.png"
+                      alt=""
+                      width={32}
+                      height={32}
+                      className="h-8 w-8 rounded-full object-cover"
+                    />
                     <span className="font-display text-lg font-semibold text-bark">
                       PARI
                     </span>

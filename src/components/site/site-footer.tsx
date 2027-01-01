@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { Leaf, Mail, MapPin, Phone } from "lucide-react";
+import Image from "next/image";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { CONTACT } from "@/lib/site";
 
 const FOOTER_LINKS = [
@@ -34,9 +35,13 @@ export function SiteFooter() {
           {/* Brand */}
           <div className="lg:col-span-5">
             <Link href="/" className="flex items-center gap-2.5">
-              <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-moss text-cream">
-                <Leaf className="h-5 w-5" />
-              </span>
+              <Image
+                src="/pari_logo.png"
+                alt=""
+                width={40}
+                height={40}
+                className="h-10 w-10 rounded-full object-cover"
+              />
               <span className="flex flex-col leading-none">
                 <span className="font-display text-2xl font-semibold">
                   PARI

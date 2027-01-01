@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "PARI" }],
   icons: {
-    icon: "/logo.svg",
+    icon: "/pari-icon.png",
   },
   openGraph: {
     title: "PARI — Book Verified Climbers for Coconut, Arecanut & Pepper Plucking · Kerala",
